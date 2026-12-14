@@ -1,0 +1,7 @@
+/* Activity page layout only; rows follow the sidebar row affordances. */
+.hermes-activity-list{display:flex;flex-direction:column;gap:2px;padding:8px;min-height:0;overflow-y:auto}
+.hermes-activity-row{display:flex;align-items:baseline;justify-content:space-between;gap:12px;width:100%;padding:6px 10px;border:0;border-radius:6px;background:transparent;color:inherit;text-align:start;cursor:pointer}
+.hermes-activity-row:hover{background:var(--ui-hover,rgb(127 127 127 / 10%))}
+.hermes-activity-title{overflow:hidden;white-space:nowrap;text-overflow:ellipsis;min-width:0;color:var(--ui-text-primary)}
+.hermes-activity-meta{flex-shrink:0;font-size:11px;color:var(--ui-text-tertiary)}
+.hermes-activity-status{padding:24px;text-align:center;color:var(--ui-text-tertiary)}
